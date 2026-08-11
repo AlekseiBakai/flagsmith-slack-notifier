@@ -1,0 +1,17 @@
+{
+  "name": "flagsmith-slack-notifier",
+  "version": "1.0.0",
+  "description": "Приймає вебхуки Flagsmith і пересилає зміни флагів у Slack",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "ISC"
+}

@@ -1,0 +1,8 @@
+[build]
+  # Статики нема — деплоїться лише функція.
+  publish = "public"
+  command = "echo 'no build step'"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
